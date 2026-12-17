@@ -31,7 +31,7 @@ Welcome to my Cybersecurity Portfolio. This repository documents my practical pr
 | **01** | Foundations of Cybersecurity | [Professional Statement (v1.0)](./01-foundations-of-cybersecurity/professional-statement.md) | Completed |
 | **02** | Play It Safe: Manage Security Risks | [Security Audit & Risk Assessment Report](./02-manage-security-risks/security-audit-report.md) | ✅ Published |
 | **03** | Connect and Protect: Networks and Network Security | [Network Security Incident Response Report (NIST CSF)](./03-networks-and-network-security/incident-response-report.md) | ✅ Published |
-| **04** | Tools of the Trade: Linux and SQL | Linux Permissions Audit & SQL Security Log Queries | Planned |
+| **04** | Tools of the Trade: Linux and SQL | [Linux Permissions Audit](./04-linux-and-sql/file-permissions-in-linux.md) · SQL Queries *(planned)* | 🔄 In Progress (M03 Published) |
 | **05** | Assets, Threats, and Vulnerabilities | Asset Classification Matrix & Vulnerability Assessment | Planned |
 | **06** | Sound the Alarm: Detection and Response | SIEM Alert Triage & Incident Response Playbook | Planned |
 | **07** | Automate Cybersecurity Tasks with Python | Python Log Parser & IoC Enrichment Script | Planned |

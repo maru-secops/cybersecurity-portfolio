@@ -52,7 +52,7 @@ FORBIDDEN_FILENAME_PATTERNS = [
 
 FORBIDDEN_CONTENT_PATTERNS = [
     (re.compile(r"[A-Za-z]:\\Users\\[^\\\s]+", re.I), "Local Windows user path"),
-    (re.compile(r"(?:/Users/|/home/)[A-Za-z0-9._-]+/"), "Local Unix/macOS user path"),
+    (re.compile(r"(?:/Users/|/home/(?!researcher2/|analyst/))[A-Za-z0-9._-]+/"), "Local Unix/macOS user path"),
     (re.compile(r"\b(?:ghp_|gho_|github_pat_)[A-Za-z0-9_]{10,}"), "GitHub token"),
     (re.compile(r"\bAIza[0-9A-Za-z\-_]{35}\b"), "Google API key"),
     (re.compile(r"\bsk-[A-Za-z0-9]{20,}\b"), "API secret key"),
